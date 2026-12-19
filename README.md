@@ -85,6 +85,7 @@
 - Data Analytics
 - Artificial Intelligence & Machine Learning
 
+
 ---
 
 ### 📊 GitHub Statistics
@@ -98,20 +99,36 @@
   <img src="https://streak-stats.demolab.com?user=SwanandB01&theme=tokyonight&hide_border=true" />
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SwanandB01&color=A855F7&style=flat-square&label=Profile+Views" alt="Profile Views" />
+</p>
+
 ---
 
 ### 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/SwanandB01">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <a href="https://www.linkedin.com/in/swanand-bhunje/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://appleweb-neon.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  &nbsp;
+  <a href="mailto:swanandbhunje2005@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
 
 ---
+
+<p align="center">
+  <i>"Building ideas into reality, one project at a time."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:A855F7&height=100&section=footer" width="100%" />
+</p>
+
+
+
 
 <p align="center">
   <i>"Building ideas into reality, one project at a time."</i>
