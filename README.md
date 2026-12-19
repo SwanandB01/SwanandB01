@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&height=60&lines=Electronics+%26+Telecommunication+Engineer;Full+Stack+Developer;Aspiring+Data+Analyst;AI+%26+Robotics+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=A855F7&center=true&vCenter=true&width=650&height=50&lines=Electronics+%26+Telecommunication+Engineer;Full+Stack+Developer;Aspiring+Data+Analyst;AI+%26+Robotics+Enthusiast" alt="Typing SVG" />
   </a>
 </p>
 
@@ -26,6 +26,7 @@
 </picture>
 
 ---
+
 
 <h3 align="center">👋 Hey, I'm Swanand!</h3>
 
