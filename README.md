@@ -130,10 +130,3 @@
 
 
 
-<p align="center">
-  <i>"Building ideas into reality, one project at a time."</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,100:58A6FF&height=100&section=footer" width="100%" />
-</p>
