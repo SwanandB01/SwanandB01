@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:102A43,100:58A6FF&height=190&section=header&text=Swanand%20Bhunje&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E1065,100:A855F7&height=190&section=header&text=Swanand%20Bhunje&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 </p>
 
 <p align="center">
